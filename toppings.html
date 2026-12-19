@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Toppings | Scoop Haven</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">Scoop Haven</a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Our Menu</a>
+            <a href="toppings.html">Toppings</a>
+            <a href="index.html#about">About Us</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+
+        <a href="toppings.html" class="cart-button">
+    Choose Toppings
+</a>
+
+    </header>
+
+
+    <!-- TOPPINGS PAGE -->
+    <main class="toppings-page">
+
+        <div class="toppings-heading">
+
+            <p class="tagline">
+                ♥ ADD MORE JOY TO YOUR SCOOP
+            </p>
+
+            <h1>Our Toppings Menu</h1>
+
+            <p>
+                Top it, love it, enjoy it!
+            </p>
+
+        </div>
+
+
+        <!-- TOPPING SELECTIONS -->
+        <section class="topping-grid">
+
+
+            <!-- ALMONDS -->
+            <label class="topping-card">
+
+                <input type="checkbox"
+                       class="topping-select"
+                       name="toppings"
+                       value="Almonds"
+                       data-price="5">
+
+                <span class="selected-mark">✓ Selected</span>
+
+                <img src="images/almonds.jpg"
+                     alt="Sliced almonds">
+
+                <h2>Almonds</h2>
+
+                <p class="price">GH₵ 5</p>
+
+            </label>
+
+
+            <!-- CHOCOLATE CHIPS -->
+            <label class="topping-card">
+
+                <input type="checkbox"
+                       class="topping-select"
+                       name="toppings"
+                       value="Chocolate Chips"
+                       data-price="6">
+
+                <span class="selected-mark">✓ Selected</span>
+
+                <img src="images/chocolate-chips.jpg"
+                     alt="Chocolate chips">
+
+                <h2>Chocolate Chips</h2>
+
+                <p class="price">GH₵ 6</p>
+
+            </label>
+
+
+            <!-- SPRINKLES -->
+            <label class="topping-card">
+
+                <input type="checkbox"
+                       class="topping-select"
+                       name="toppings"
+                       value="Sprinkles"
+                       data-price="5">
+
+                <span class="selected-mark">✓ Selected</span>
+
+                <img src="images/sprinkles.jpg"
+                     alt="Colourful sprinkles">
+
+                <h2>Sprinkles</h2>
+
+                <p class="price">GH₵ 5</p>
+
+            </label>
+
+
+            <!-- FRUITS -->
+            <label class="topping-card">
+
+                <input type="checkbox"
+                       class="topping-select"
+                       name="toppings"
+                       value="Fruits"
+                       data-price="8">
+
+                <span class="selected-mark">✓ Selected</span>
+
+                <img src="images/fruits.jpg"
+                     alt="Fresh assorted fruits">
+
+                <h2>Fruits</h2>
+
+                <p class="price">GH₵ 8</p>
+
+            </label>
+
+
+            <!-- COOKIES -->
+            <label class="topping-card">
+
+                <input type="checkbox"
+                       class="topping-select"
+                       name="toppings"
+                       value="Cookies"
+                       data-price="6">
+
+                <span class="selected-mark">✓ Selected</span>
+
+                <img src="images/cookie.jpg"
+                     alt="Crushed cookies">
+
+                <h2>Cookies</h2>
+
+                <p class="price">GH₵ 6</p>
+
+            </label>
+
+
+            <!-- CANDY BITS -->
+            <label class="topping-card">
+
+                <input type="checkbox"
+                       class="topping-select"
+                       name="toppings"
+                       value="Candy Bits"
+                       data-price="7">
+
+                <span class="selected-mark">✓ Selected</span>
+
+                <img src="images/candy-bits.jpg"
+                     alt="Colourful candy bits">
+
+                <h2>Candy Bits</h2>
+
+                <p class="price">GH₵ 7</p>
+
+            </label>
+
+
+            <!-- CHOCOLATE SYRUP -->
+            <label class="topping-card">
+
+                <input type="checkbox"
+                       class="topping-select"
+                       name="toppings"
+                       value="Chocolate Syrup"
+                       data-price="7">
+
+                <span class="selected-mark">✓ Selected</span>
+
+                <img src="images/chocolate-syrup.jpg"
+                     alt="Chocolate syrup">
+
+                <h2>Chocolate Syrup</h2>
+
+                <p class="price">GH₵ 7</p>
+
+            </label>
+
+
+            <!-- WAFER CRUNCH -->
+            <label class="topping-card">
+
+                <input type="checkbox"
+                       class="topping-select"
+                       name="toppings"
+                       value="Wafer Crunch"
+                       data-price="5">
+
+                <span class="selected-mark">✓ Selected</span>
+
+                <img src="images/wafer-crunch.jpg"
+                     alt="Crushed wafer pieces">
+
+                <h2>Wafer Crunch</h2>
+
+                <p class="price">GH₵ 5</p>
+
+            </label>
+
+
+        </section>
+
+<!-- TOPPING ORDER SUMMARY -->
+<section class="topping-summary">
+
+    <h2>Your Topping Selection</h2>
+
+    <div id="selected-toppings">
+        No toppings selected yet.
+    </div>
+
+    <h3>
+        Total: GH₵ <span id="topping-total">0</span>
+    </h3>
+
+    <button type="button" id="add-toppings-btn" class="add-to-cart">
+        Add Selected Toppings to Cart
+    </button>
+<a href="cart.html" class="checkout-button">
+    View My Cart →
+</a>
+</section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="shop-footer">
+
+        <h3>Scoop Haven</h3>
+
+        <p>A little happiness in every scoop.</p>
+
+        <p>&copy; 2026 Scoop Haven. All rights reserved.</p>
+
+    </footer>
+
+<script src="script.js"></script>
+</body>
+</html>

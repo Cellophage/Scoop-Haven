@@ -1,0 +1,344 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout | Scoop Haven</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">Scoop Haven</a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Our Menu</a>
+            <a href="toppings.html">Toppings</a>
+            <a href="index.html#about">About Us</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+
+        <a href="cart.html" class="cart-button">
+            My Cart
+        </a>
+
+    </header>
+
+
+    <!-- CHECKOUT PAGE -->
+    <main class="checkout-page">
+
+        <!-- PAGE HEADING -->
+        <section class="checkout-heading">
+
+            <p class="tagline">♥ CHECKOUT</p>
+
+            <h1>Complete Your Order</h1>
+
+            <p>
+                Just a few details and your sweet treats
+                will be on their way!
+            </p>
+
+        </section>
+
+
+        <!-- CHECKOUT LAYOUT -->
+        <div class="checkout-container">
+
+
+            <!-- LEFT COLUMN -->
+            <div class="checkout-left">
+
+
+                <!-- CUSTOMER INFORMATION -->
+                <section class="checkout-card">
+
+                    <div class="checkout-card-heading">
+
+                        <h2>♙ Delivery Information</h2>
+
+                    </div>
+
+                    <form id="checkout-form">
+
+                        <div class="form-group">
+
+                            <label for="customer-name">
+                                Full Name *
+                            </label>
+
+                            <input
+                                type="text"
+                                id="customer-name"
+                                name="customer-name"
+                                placeholder="Enter your full name"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-row">
+
+                            <div class="form-group">
+
+                                <label for="customer-phone">
+                                    Phone Number *
+                                </label>
+
+                                <input
+                                    type="tel"
+                                    id="customer-phone"
+                                    name="customer-phone"
+                                    placeholder="Enter your phone number"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="customer-email">
+                                    Email Address *
+                                </label>
+
+                                <input
+                                    type="email"
+                                    id="customer-email"
+                                    name="customer-email"
+                                    placeholder="Enter your email address"
+                                    required
+                                >
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="delivery-address">
+                                Delivery Address *
+                            </label>
+
+                            <textarea
+                                id="delivery-address"
+                                name="delivery-address"
+                                placeholder="House/Apartment, Street, Area, City"
+                                rows="3"
+                                required
+                            ></textarea>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="order-notes">
+                                Additional Notes (Optional)
+                            </label>
+
+                            <textarea
+                                id="order-notes"
+                                name="order-notes"
+                                placeholder="Any special instructions for your order?"
+                                rows="2"
+                            ></textarea>
+
+                        </div>
+
+
+                    </form>
+
+                </section>
+
+
+                <!-- DELIVERY METHOD -->
+                <section class="checkout-card">
+
+                    <div class="checkout-card-heading">
+
+                        <h2>♧ Delivery Method</h2>
+
+                    </div>
+
+
+                    <div class="delivery-options">
+
+                        <label class="delivery-option">
+
+                            <input
+                                type="radio"
+                                name="delivery-method"
+                                value="delivery"
+                                form="checkout-form"
+                                checked
+                            >
+
+                            <div>
+
+                                <h3>Home Delivery</h3>
+
+                                <p>
+                                    We'll bring it to your doorstep.
+                                </p>
+
+                            </div>
+
+                        </label>
+
+
+                        <label class="delivery-option">
+
+                            <input
+                                type="radio"
+                                name="delivery-method"
+                                value="pickup"
+                                form="checkout-form"
+                            >
+
+                            <div>
+
+                                <h3>Pick Up</h3>
+
+                                <p>
+                                    You'll pick it up yourself.
+                                </p>
+
+                            </div>
+
+                        </label>
+
+                    </div>
+
+
+                    <p class="delivery-message">
+                        ♥ Thank you for choosing Scoop Haven!
+                    </p>
+
+                </section>
+
+            </div>
+
+
+            <!-- RIGHT COLUMN: ORDER SUMMARY -->
+            <section class="checkout-card order-summary">
+
+                <div class="checkout-card-heading">
+
+                    <h2>♧ Your Order Summary</h2>
+
+                </div>
+
+
+                <!-- PRODUCTS WILL APPEAR HERE -->
+                <div id="checkout-items">
+
+                    <p>Your order items will appear here.</p>
+
+                </div>
+
+
+                <!-- PRICE BREAKDOWN -->
+                <div class="checkout-prices">
+
+                    <div class="price-row">
+
+                        <span>Subtotal</span>
+
+                        <strong>
+                            GH₵ <span id="checkout-subtotal">0</span>
+                        </strong>
+
+                    </div>
+
+
+                    <div class="price-row">
+
+                        <span>Delivery Fee</span>
+
+                        <strong>
+                            GH₵ <span id="checkout-delivery">0</span>
+                        </strong>
+
+                    </div>
+
+
+                    <div class="price-row final-price">
+
+                        <span>Total</span>
+
+                        <strong>
+                            GH₵ <span id="checkout-total">0</span>
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SECURITY MESSAGE -->
+                <div class="checkout-security">
+
+                    <span>♢</span>
+
+                    <p>
+                        Your information is secure and will
+                        only be used to process your order.
+                    </p>
+
+                </div>
+
+
+                <!-- PLACE ORDER BUTTON -->
+                <button
+                    type="submit"
+                    form="checkout-form"
+                    id="place-order-btn"
+                    class="place-order-button"
+                >
+                    ♥ Place Order
+                </button>
+
+
+                <p class="checkout-thank-you">
+                    Thank you for choosing Scoop Haven!
+                </p>
+
+            </section>
+
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="shop-footer">
+
+        <h3>Scoop Haven</h3>
+
+        <p>A little happiness in every scoop.</p>
+
+        <p>
+            &copy; 2026 Scoop Haven. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
